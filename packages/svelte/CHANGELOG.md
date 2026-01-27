@@ -1,5 +1,11 @@
 # svelte
 
+## 5.48.5
+
+### Patch Changes
+
+- fix: each block breaking with effects interspersed among items ([#17550](https://github.com/sveltejs/svelte/pull/17550))
+
 ## 5.48.4
 
 ### Patch Changes
